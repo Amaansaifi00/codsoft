@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUDIOLINK - Multi-Device Audio Router</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">AUDIO<span>LINK</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <p class="hero-tag">Web-Based Audio Routing</p>
+    <h1>One Source.<br><span>Many Devices.</span></h1>
+    <p class="hero-sub">AUDIOLINK broadcasts a single audio source to
+    multiple Bluetooth output devices simultaneously — all from your
+    browser. No installation required.</p>
+    <div class="hero-btns">
+      <a href="https://github.com/Amaansaifi00" target="_blank" class="btn">View on GitHub</a>
+      <a href=" https://amaansaifi00.github.io/AUDIOLINK/" class="btn btn-ghost">Live Demo ↗</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="sec">
+    <div class="about-grid">
+      <div class="about-img">🔊</div>
+      <div>
+        <span class="lbl">About the Project</span>
+        <h2>Audio routing, reimagined for the web.</h2>
+        <p>AUDIOLINK is a web app that takes one audio source — music,
+        a podcast, or any system audio — and sends it to multiple
+        Bluetooth devices at the same time.</p>
+        <p>Built with the Web Audio API and getDisplayMedia. No cables,
+        no extra software, no complicated setup.</p>
+        <div class="badges">
+          <span class="badge">Web Audio API</span>
+          <span class="badge">Open Source</span>
+          <span class="badge">No Install</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="sec">
+    <span class="lbl">What It Does</span>
+    <h2>Features</h2>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat-ico">📡</div>
+        <h3>Multi-Device Broadcast</h3>
+        <p>Send one audio source to many Bluetooth devices simultaneously.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-ico">🎛️</div>
+        <h3>Per-Route Controls</h3>
+        <p>Adjust gain, delay, and filters independently for each device.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-ico">🛡️</div>
+        <h3>Audio Limiter</h3>
+        <p>AudioWorkletNode prevents clipping and protects audio quality.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-ico">🔌</div>
+        <h3>No Installation</h3>
+        <p>Runs entirely in the browser. Nothing to download or install.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-ico">🔀</div>
+        <h3>Dynamic Routes</h3>
+        <p>Add or remove output routes at any time through a clean UI.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-ico">🔒</div>
+        <h3>Feedback Guard</h3>
+        <p>Built-in safety prevents audio feedback loops automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="sec">
+    <span class="lbl">Simple Process</span>
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Capture Audio</h3>
+        <p>Browser captures system audio using the getDisplayMedia API.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Process &amp; Route</h3>
+        <p>Web Audio API splits and processes the stream per device.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Output to Devices</h3>
+        <p>Each Bluetooth device receives its own controlled audio stream.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="tech" class="sec">
+    <span class="lbl">Built With</span>
+    <h2>Tech Stack</h2>
+    <div class="tech-wrap">
+      <span class="tech"><b>HTML</b> Structure</span>
+      <span class="tech"><b>CSS</b> Styling</span>
+      <span class="tech"><b>JavaScript</b> Logic</span>
+      <span class="tech"><b>Web Audio API</b> Engine</span>
+      <span class="tech"><b>AudioWorkletNode</b> Limiter</span>
+      <span class="tech"><b>getDisplayMedia</b> Capture</span>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section id="project" class="sec">
+    <span class="lbl">Source Code</span>
+    <h2>The Project</h2>
+    <div class="proj-box">
+      <h3>AUDIOLINK — Multi-Device Audio Router (Web Based)</h3>
+      <p>A web-based application to broadcast a single audio source to
+      multiple Bluetooth output devices simultaneously using the Web
+      Audio API and getDisplayMedia.</p>
+      <p>Engineered per-route audio controls for real-time gain, delay,
+      and filtering. Implemented an audio limiter using AudioWorkletNode
+      to prevent signal clipping. Designed with dynamic route management
+      and a feedback loop safety guard.</p>
+      <div class="proj-tags">
+        <span>Web Audio API</span>
+        <span>JavaScript</span>
+        <span>getDisplayMedia</span>
+        <span>AudioWorklet</span>
+        <span>Open Source</span>
+      </div>
+      <div class="proj-links">
+        <a href="https://github.com/Amaansaifi00" target="_blank">View on GitHub ↗</a>
+        <a href=" https://amaansaifi00.github.io/AUDIOLINK/" target="_blank">Live Demo ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <span class="lbl">Get Started</span>
+    <h2>Try <span>AUDIOLINK</span> Today</h2>
+    <p>Open source and free. Check the code, fork it, or use it live.</p>
+    <div class="cta-btns">
+      <a href="https://github.com/Amaansaifi00" target="_blank" class="btn btn-gold">GitHub Repository</a>
+      <a href=" https://amaansaifi00.github.io/AUDIOLINK/" class="btn btn-ghost">Live Demo ↗</a>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact" class="sec">
+    <span class="lbl">Get In Touch</span>
+    <h2>Contact</h2>
+    <div class="contact-list">
+      <div class="ci">
+        <span>📧</span>
+        <a href="mailto:as9982705@gmail.com">as9982705@gmail.com</a>
+      </div>
+      <div class="ci">
+        <span>📞</span>
+        <p>(+91) 9310168391</p>
+      </div>
+      <div class="ci">
+        <span>💼</span>
+        <a href="https://www.linkedin.com/in/amaan-saifi-188443364/" target="_blank">linkedin.com/in/amaan-saifi</a>
+      </div>
+      <div class="ci">
+        <span>🐙</span>
+        <a href="https://github.com/Amaansaifi00" target="_blank">github.com/Amaansaifi00</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <span>Amaan Saifi</span>. AUDIOLINK — Open Source Project.</p>
+    <div class="foot-links">
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="https://github.com/Amaansaifi00" target="_blank">GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>

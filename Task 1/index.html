@@ -1,0 +1,169 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amaan Saifi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">AS</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <p class="hero-tag">Hello, I'm</p>
+      <h1 class="hero-name">Amaan Saifi</h1>
+      <p class="hero-tagline">Aspiring Full-Stack Developer|CSE Student at ABES Institute of Technology·</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="https://github.com/Amaansaifi00" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <!-- Replace with your actual photo -->
+        <img src="photo.jpg" alt="Amaan Saifi" class="about-img">
+      </div>
+      <div class="about-text">
+        <span class="section-label">About Me</span>
+        <h2>Building the web, one project at a time.</h2>
+        <p>I'm Amaan Saifi, a Computer Science & Engineering student at ABES Institute of Technology, Ghaziabad (Batch 2024–2028). I'm passionate about web development, cloud computing, and building tools that solve real problems.</p>
+        <p>My goal is to transition from understanding how technology works to actively engineering solutions for real-world problems. I approach learning with an emphasis on hands-on practice, logical thinking, and incremental improvement. Whether building a simple web app or configuring a local server, I am committed to developing a strong, practical technical foundation.</p>
+        <div class="about-badges">
+          <span class="badge">CSE @ ABESIT</span>
+          <span class="badge">ISTE Member</span>
+          <span class="badge">Batch 2024–2028</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <span class="section-label">What I Know</span>
+      <h2>Skills & Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>C / C++</h3>
+          <p>System programming, data structures, algorithms</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML / CSS / JS</h3>
+          <p>Web development, UI design, responsive layouts</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <p>Scripting, automation, data processing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <span class="section-label">My Work</span>
+      <h2>Academic Projects</h2>
+      <div class="projects-grid">
+
+        <!-- AUDIOLINK Project (from resume) -->
+        <div class="project-card featured">
+          <div class="project-thumb">
+            <span class="project-emoji">🔊</span>
+            <span class="project-featured-tag">Featured</span>
+          </div>
+          <div class="project-info">
+            <h3>AUDIOLINK — Multi-Device Audio Router</h3>
+            <p>A web-based application that broadcasts a single audio source to multiple Bluetooth output devices simultaneously using the Web Audio API and getDisplayMedia.</p>
+            <ul class="project-points">
+              <li>Per-route controls for real-time gain, delay, and filtering</li>
+              <li>Audio limiter via AudioWorkletNode to prevent signal clipping</li>
+              <li>Dynamic route management with feedback loop safety guard</li>
+              <li>No software installation required</li>
+            </ul>
+            <div class="project-tags">
+              <span>Web Audio API</span>
+              <span>JavaScript</span>
+              <span>getDisplayMedia</span>
+              <span>AudioWorklet</span>
+            </div>
+            <a href="https://github.com/Amaansaifi00" target="_blank" class="btn btn-sm">View on GitHub ↗</a>
+            <a href=" https://amaansaifi00.github.io/AUDIOLINK/" target="_blank"  class="btn btn-sm">View on Website ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="section resume">
+    <div class="container resume-center">
+      <span class="section-label">My Resume</span>
+      <h2>Want to know more?</h2>
+      <p>Download my resume to see my full academic background, skills, and project details.</p>
+      <a href="My_Resume.pdf" download class="btn">⬇ Download Resume</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h2>Contact Me</h2>
+      <div class="contact-items">
+        <div class="contact-item">
+          <span>📧</span>
+          <a href="mailto:as9982705@gmail.com">as9982705@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <a href="tel:+919310168391">(+91) 9310168391</a>
+        </div>
+        <div class="contact-item">
+          <span>💼</span>
+          <a href="https://www.linkedin.com/in/amaan-saifi-188443364/" target="_blank">linkedin.com/in/amaan-saifi</a>
+        </div>
+        <div class="contact-item">
+          <span>🐙</span>
+          <a href="https://github.com/Amaansaifi00" target="_blank">github.com/Amaansaifi00</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Amaan Saifi. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/Amaansaifi00" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
